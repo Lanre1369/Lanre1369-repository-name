@@ -59,4 +59,3 @@ jobs:
             }
 
           allowed_tools: Bash(npm:*),Bash(sqlite3:*),mcp_playwright_browser_snapshot,mcp_playwright_browser_click,mcp_playwright_browser_fill,mcp_playwright_browser_navigate
-          
